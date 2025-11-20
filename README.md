@@ -1,16 +1,29 @@
-## Hi there 👋
+# 🧙‍♂️ Welcome to Nesma's Realm!
 
-<!--
-**Ruby744/Ruby744** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "I turn coffee into code and bugs into features."
 
-Here are some ideas to get you started:
+### 🗺️ Character Stats
+* **Class:** Full Stack Wizard
+* **Level:** Lvl 22 (Age)
+* **Guild:** Xiamen University Malaysia
+* **Mana Source:** ☕ Coffee & 😴 sleep
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚔️ Current Quests
+- [ ] Defeating the University FYP Boss
+- [ ] Grinding XP in ASP.NET
+- [ ] Side Quest: Reading books
+
+### 🎒 Inventory (Tech Stack)
+| Category | Items |
+| :--- | :--- |
+| **Languages** | Python, JavaScript, C++ |
+| **Tools** | Git, VS Code, Adobe |
+| **OS** | Linux, Windows |
+
+
+
+[Connect with me on [LinkedIn](https://www.linkedin.com/in/nesma-gamil-abduljalil-saif-23bb31236/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2FWQszgxzSsiA5HmJ9NqkZw%3D%3D)] | [Visit my Portfolio](Still in progress )
+
+![Nesma's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ruby744&show_icons=true&theme=rose)
